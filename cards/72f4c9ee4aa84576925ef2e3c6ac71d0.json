@@ -1,0 +1,13 @@
+{
+  "body": "SOW budget line \"Infrastructure, docs and demo\" ($500 shared with the evidence card). Production-like hosting for the API, the lookup page and the daily re-check job; a database; a domain.\nDone when: the API and the lookup page are reachable on the domain, and the daily re-check has run once on the server (log line shown).",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.504757Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[Infra] Hosting, database, domain, deploy",
+  "uid": "72f4c9ee4aa84576925ef2e3c6ac71d0",
+  "updated_at": "2026-12-02T08:53:10.504757Z"
+}

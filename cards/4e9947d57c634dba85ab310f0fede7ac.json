@@ -1,0 +1,13 @@
+{
+  "body": "SOW Deliverable 2 (Weeks 2-3). Input: sender and recipient addresses. Output: verified with the org name + domain, or a warning with its reason: changed in the last 30 days, not in the directory, or an invalid address/checksum (StrKey CRC16).\nDone when: the test suite has one passing case each for verified, recently changed, unknown and invalid. Depends on D1a/D1c data.",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.363639Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[D2a] Check engine: verified / recently changed / unknown / invalid",
+  "uid": "4e9947d57c634dba85ab310f0fede7ac",
+  "updated_at": "2026-12-02T08:53:10.363639Z"
+}

@@ -1,0 +1,13 @@
+{
+  "body": "SOW Deliverable 3 (Week 4); also the month-1 free GTM tool. Paste an address and see who it belongs to and any warning, with no wallet connection.\nDone when: the public URL is live; for the same addresses (verified, lookalike, unknown), the page and the API return the same result.",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.477721Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[D3c] Public lookup page (no wallet connection)",
+  "uid": "1244073a7f194b4bbe5862a3aca9ab23",
+  "updated_at": "2026-12-02T08:53:10.477721Z"
+}

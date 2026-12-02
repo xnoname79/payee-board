@@ -1,0 +1,13 @@
+{
+  "body": "SOW Week 4 + section 6. Demo at a Vietnam Chapter session (lead Tiffany Hoang). Collect feedback from >=3 people (wallet teams, payout companies, or finance staff who pay in USDC). Write the setup guide, record the demo video, and write the end-of-sprint report linking each deliverable to its evidence (6.1 table).\nDone when: the report doc links the repo, directory, test report, testnet tx, API docs, lookup page and video, plus the feedback summary, and is sent to the Chapter Lead.",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.534767Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[Evidence] Chapter demo, feedback from >=3 users, setup guide, video, final report",
+  "uid": "6e949259e8de4390897584f728fb8e81",
+  "updated_at": "2026-12-02T08:53:10.534767Z"
+}

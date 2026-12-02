@@ -1,0 +1,13 @@
+{
+  "body": "SOW Deliverable 2 (Week 3). Using the sender's public payment history from Horizon, warn when the recipient shares its first and last characters with an address the sender has paid before but is a different address. Also flag lookalikes that recently sent the sender a tiny payment.\nDone when: a lookalike test case passes; on testnet, a staged attack (a tiny payment from a lookalike address) triggers the lookalike warning, and the tx hash + the warning output are saved for evidence.",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.392531Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[D2b] Address-poisoning detection from Horizon + staged testnet attack",
+  "uid": "e373ce62b31f4725bd74ee5597a433f9",
+  "updated_at": "2026-12-02T08:53:10.392531Z"
+}

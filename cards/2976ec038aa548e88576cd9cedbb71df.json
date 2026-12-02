@@ -1,0 +1,13 @@
+{
+  "body": "SOW Deliverable 1 (Week 2). A business signs a SEP-10 challenge to prove it controls the address, then proves it owns its domain by listing the address in its stellar.toml or in a DNS TXT record.\nDone when: a test business on its own domain registers and shows as verified; a registration with a wrong signature is rejected; a registration without the domain proof is rejected (one test per case). Record the demo for the evidence video.",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.304405Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[D1b] SEP-10 self-registration + domain proof (stellar.toml or DNS TXT)",
+  "uid": "2976ec038aa548e88576cd9cedbb71df",
+  "updated_at": "2026-12-02T08:53:10.304405Z"
+}

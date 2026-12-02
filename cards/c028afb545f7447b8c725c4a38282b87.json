@@ -1,0 +1,13 @@
+{
+  "body": "SOW: Week 1 \"Set up the repository\"; evidence for every deliverable links to this repo.\nBlocks every other card: no source, no git and no stack exist yet.\nNeeds a decision from the user: the language/framework, the database and the hosting.\nDone when: the public repo URL exists; a clone runs one build command and one test command, and the test command prints 1 passing test; the repo URL is filled into the SOW Google Doc (\"Project's Github\").",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.234102Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[W1] Setup: pick stack, git init, public GitHub repo, build + test commands",
+  "uid": "c028afb545f7447b8c725c4a38282b87",
+  "updated_at": "2026-12-02T08:53:10.234102Z"
+}

@@ -1,0 +1,13 @@
+{
+  "body": "SOW Deliverable 1 (Week 1). Crawl the SEP-1 stellar.toml files of anchors and issuers. Mark an address verified only when (a) the domain's stellar.toml lists it AND (b) the account's on-chain home_domain points back to that domain. Store the proof (toml URL, home_domain, checked_at).\nDone when: the directory holds >=20 verified addresses from >=10 distinct domains, each with its proof stored; a test shows that an address listed in a toml whose home_domain does not match is NOT verified.",
+  "claimed_agent": "",
+  "claimed_by": "",
+  "created_at": "2026-12-02T08:53:10.276293Z",
+  "created_by": "axz79",
+  "deleted_at": "",
+  "source": "agent",
+  "status": "todo",
+  "title": "[D1a] stellar.toml crawler + two-way home_domain check, seed directory",
+  "uid": "2f46093ad5b944dd810ea66d1b0150c4",
+  "updated_at": "2026-12-02T08:53:10.276293Z"
+}
