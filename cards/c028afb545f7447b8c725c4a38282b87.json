@@ -6,8 +6,8 @@
   "created_by": "axz79",
   "deleted_at": "",
   "source": "agent",
-  "status": "todo",
+  "status": "in_progress",
   "title": "[W1] Setup: pick stack, git init, public GitHub repo, build + test commands",
   "uid": "c028afb545f7447b8c725c4a38282b87",
-  "updated_at": "2026-12-02T08:53:10.234102Z"
+  "updated_at": "2026-12-08T06:20:05.023Z"
 }
