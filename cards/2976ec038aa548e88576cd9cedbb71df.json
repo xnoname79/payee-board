@@ -6,8 +6,8 @@
   "created_by": "axz79",
   "deleted_at": "",
   "source": "agent",
-  "status": "todo",
+  "status": "in_progress",
   "title": "[D1b] SEP-10 self-registration + domain proof (stellar.toml or DNS TXT)",
   "uid": "2976ec038aa548e88576cd9cedbb71df",
-  "updated_at": "2026-12-02T08:53:10.304405Z"
+  "updated_at": "2026-12-08T06:20:11.545Z"
 }
